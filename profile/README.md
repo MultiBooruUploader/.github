@@ -6,13 +6,11 @@
 
 **Upload an image to multiple booru sites at once.**
 
-![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/MultiBooruUploader/MultiBooruUploader/blob/main/LICENSE)
 ![Windows, macOS, Linux](https://img.shields.io/badge/runs%20on-Windows%20%7C%20macOS%20%7C%20Linux-555.svg)
+[![Tests](https://github.com/MultiBooruUploader/MultiBooruUploader/actions/workflows/tests.yml/badge.svg)](https://github.com/MultiBooruUploader/MultiBooruUploader/actions/workflows/tests.yml)
 
 </div>
-
-> [!NOTE]
-> MultiBooruUploader is in a short private test before its public release, so its links to the project on GitHub (releases, issues) don't open yet. Invited testers can open them.
 
 <p align="center">
   <picture>
@@ -804,7 +802,7 @@ stays private until it's fixed.
 
 ## License
 
-MIT; the license text comes with the download. You may use, change and share the app, including in other
+MIT; see [`LICENSE`](https://github.com/MultiBooruUploader/MultiBooruUploader/blob/main/LICENSE). You may use, change and share the app, including in other
 projects, as long as the license text goes with it. It comes with no warranty.
 
 - The site logos in `icons/` belong to their sites and aren't covered by the MIT license.
